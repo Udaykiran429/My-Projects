@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="header">
+   <div class="container">
+    <nav>
+        <img src="images/logo.png" class="logo">    
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">contact</a></li>  
+        </ul>
+    </nav>
+    <div class="header-text">
+        <p>UI/UX Desinger</p>
+        <h1>Hi,I'm <span>Peter Parker</span><br> from Bengaluru </h1>
+    </div>
+   </div>
+
+</div>  
+ 
+<!-- ----------------- about ----------------- -->
+
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title"><u>About me</u></h1>
+                <p style="font-size: 25px;">I'm a Post Graduate and an Expert in Full stack web development and had relevent skills according to the market need. I'm a quick learner and Effcient Worker.I had strong communication Skills and I'm adaptable at any conditions. And overall and Web developer and I.T enthusiasist.</p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UI/UX</span><br>Designing Web/App Interfaces</li>
+                        <li><span>Web development</span><br>Web app development</li>
+                        <li><span>App development</span><br>Building Android/IOS apps</li>
+                    </ul>
+                </div>
+                 <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2021 - Current</span><br>UI/UX Design Training at ET Institue</li>
+                        <li><span>2019 - 2021</span><br>Team Lead at StartUp LLC.</li>
+                        <li><span>2016 - 2017</span><br>Internship at ekart eCommerce.</li>
+                    </ul>
+                </div>
+                 <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2016</span><br>UI/UX Design Training at ET Institue</li>
+                        <li><span>2016</span><br>MBA from MIT Banglore</li>
+                        <li><span>2014</span><br>BBA from ISM Banglore</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <div class="copyright">
+        <p>Copyright © belongs to Peter. Made with <i class="fas fa-heart"></i>VS code.</p>
+    
+</div>
+
+
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
