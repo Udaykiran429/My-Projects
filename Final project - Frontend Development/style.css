@@ -1,0 +1,106 @@
+body {
+    background: url(images/Background2.png);
+}
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 0;
+    margin-left: 0px;
+    margin-top: 0px;
+    align-items: center;
+    padding: 0px 100px 0px 60px;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 60px;
+    font-weight: bold;
+}
+.links li {
+    color: rgb(219, 224, 227);
+    font-size: 30px;
+    cursor: pointer;
+}
+.links li:hover{
+    color: rgb(131, 233, 249);   
+}
+
+.nav-1{
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+.logo {
+    color: rgb(36, 183, 14);
+    font-weight: bold;
+    font-size: 40px;
+    margin-left: 15px;
+    cursor: pointer;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+
+}
+.h1{
+    color: rgb(241, 242, 244);
+    text-align: center;
+    text-decoration: underline;
+}
+.text-file {
+   color: hsl(0, 7%, 86%);
+    font-weight: bolder;
+    font-size: 20px;
+    background-color: black;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+   }
+
+   .anime{
+       border: 2px solid white;
+       border-radius: 50%;
+       margin-left: 800px;
+       align-items: center;
+       position: relative;
+       margin-bottom: 20px;
+       top: -200px;
+   }
+   
+  #anime {
+    background: url(images/anime.jpg);
+    height: 500px;
+    width: 500px;
+    background-size: cover;
+   } 
+  .series{
+    display: flex;
+    padding-left: 50px;
+    margin-top: -430px;
+    gap: 20px;
+    padding-bottom: 50px;
+}
+#anime1,#anime2,#anime3,#anime4 {
+    border: 2px solid white;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+}
+
+#anime1 {
+    background: url(images/anime1.jpg);
+    background-size: cover;
+}
+
+#anime2 {
+    background: url(images/anime2.jpg);
+    background-size: cover;
+}
+
+#anime3 {
+    background: url(images/anime3.jpg);
+    background-size: cover;
+}
+
+#anime4 {
+    background: url(images/anime4.jpg);
+    background-size: cover;
+}
+
+
